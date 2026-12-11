@@ -988,3 +988,13 @@
   author: leoz86
   mode: web
   image: images/repo-otter.webp
+
+- name: gode
+  description: >-
+    An open-source native code editor for macOS, Windows, and Linux (preview).
+    Edit code with language-server support, review Git changes, and run
+    integrated terminals in one workspace.
+  url: https://github.com/pizixi/gode
+  author: pizixi
+  mode: native
+  image: images/gode.webp
