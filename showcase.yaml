@@ -956,3 +956,13 @@
   author: DeliciousBuding
   mode: native
   image: images/rclonego.jpg
+
+- name: DidaDesk
+  description: >-
+    A small desktop app for your Dida365 / TickTick tasks, built on DidaCLI.
+    Add tasks from anywhere with a quick-capture shortcut, use a command palette,
+    and move one occurrence of a recurring task after previewing the change.
+  url: https://github.com/DeliciousBuding/didadesk
+  author: DeliciousBuding
+  mode: native
+  image: images/didadesk.jpg
