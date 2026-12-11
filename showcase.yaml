@@ -977,3 +977,14 @@
   author: zcyoung2000
   mode: native
   image: images/myguo.jpg
+
+- name: "RepoOtter · 獭库"
+  description: >-
+    An offline desktop app that scans the project folders on your machine and
+    shows what each one is, its stack, its size and any uncommitted or unpushed
+    changes. Tag, note and pin projects, and find space to reclaim from
+    duplicates, large files and caches.
+  url: https://repootter.dev
+  author: leoz86
+  mode: web
+  image: images/repo-otter.webp
